@@ -12,7 +12,9 @@ and implementing repositories. `CLEAR_WITH_EXPLICIT_BOUNDARY` means the
 behavior is mapped without granting a related migration, deployment or
 standards claim. `OPEN` would block candidate-bound evidence.
 
-The six component API reviews remain open. The crosswalk therefore validates
+This crosswalk records preparation, not campaign results. For the original frozen candidate, see the [public integration qualification summary](https://github.com/RobLe3/iicp-qualification/blob/2741222c39e9b6574ac758287a52e662f47819d5/reports/FINAL-QUALIFICATION-SUMMARY.md). Its finite acceptance does not close this separate feature-freeze gate.
+
+In the dated crosswalk, the six component API reviews remain open. The crosswalk therefore validates
 but does not yet pass its strict freeze gate:
 
 ```bash

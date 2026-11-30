@@ -9,7 +9,7 @@ Provider-neutral discovery, eligibility and execution handoff for intelligence w
 
 ## Ecosystem status at a glance
 
-*Verified against public repository evidence on 2026-09-25. Releases,
+*September 25 release overview; qualification evidence updated November 30. Releases,
 deployment and qualification are separate states; see the linked records for
 their exact scope.*
 
@@ -19,6 +19,7 @@ their exact scope.*
 | Implementations | The [public repository catalogue](IMPLEMENTATIONS.md) lists PHP and Rust Directory implementations; Python, TypeScript and Rust consumer/provider SDKs; an experimental browser node; and an optional Management developer preview. Their package versions and support boundaries are independent. |
 | Operation | The PHP Directory is the project-operated Genesis code line. The Rust Directory is an operator preview, not Genesis authority; Management is a developer preview, not a deployed service. [Public operational evidence](https://iicp.network/external-evidence) is project-operated and must not be mistaken for independent deployment. |
 | Verification | IICP publishes [schemas and registries](spec/v1.9/README.md), [executable fixtures](spec/v1.9/conformance-test-suite.md), a [standalone black-box runner](conformance-runner/README.md) and [release-integrity controls](SPEC_RELEASE_PROCESS.md). Same-project parity is implementation evidence, not independent interoperability. |
+| Integration qualification | The [public qualification summary](https://github.com/RobLe3/iicp-qualification/blob/2741222c39e9b6574ac758287a52e662f47819d5/reports/FINAL-QUALIFICATION-SUMMARY.md) records 64 accepted shards across six components and four targets for the original frozen candidate. Later development changes do not inherit those receipts; the corrected successor is not qualified or frozen. |
 | Open gates | The [coordinated pre-1.0 boundary](pre1/README.md) is not a completed stability certification. An [independently authored implementation](https://github.com/RobLe3/IICP/issues/31) and externally operated interoperability evidence remain unestablished. IICP has no IETF ratification or IANA service-port assignment. |
 
 ### Compared with adjacent Internet-Drafts

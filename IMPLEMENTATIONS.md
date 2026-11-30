@@ -15,6 +15,7 @@ not public build, conformance or governance dependencies.
 | [iicp-client-rust](https://github.com/RobLe3/iicp-client-rust) | Rust consumer and provider SDK | rust | public | active | 0.7.109 |
 | [iicp-web-node](https://github.com/RobLe3/iicp-web-node) | browser-native IICP consumer and provider implementation | typescript | public | experimental | 0.2.6 |
 | [iicp-management](https://github.com/RobLe3/iicp-management) | implementation-neutral management contracts, deterministic core and conformance material | rust | public | developer-preview | 0.11.0 |
+| [iicp-qualification](https://github.com/RobLe3/iicp-qualification) | public qualification reporting and receipt derivatives; not an implementation or acceptance authority | Python | public | active | — |
 
 ## Governance boundary
 

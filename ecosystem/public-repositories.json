@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-26",
+  "generated_at": "2026-11-30",
   "repositories": [
     {
       "authority": "normative protocol, registries and reviewed research",
@@ -85,6 +85,16 @@
       "protocol": "1.9",
       "release": "0.11.0",
       "url": "https://github.com/RobLe3/iicp-management"
+    },
+    {
+      "authority": "public qualification reporting and receipt derivatives; not an implementation or acceptance authority",
+      "id": "qualification-reporting",
+      "language": "Python",
+      "lifecycle": "active",
+      "name": "iicp-qualification",
+      "protocol": null,
+      "release": null,
+      "url": "https://github.com/RobLe3/iicp-qualification"
     }
   ],
   "schema": "iicp.public-repositories.v1"
