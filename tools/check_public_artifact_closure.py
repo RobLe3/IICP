@@ -37,7 +37,7 @@ TEXT_SUFFIXES = {".md", ".json", ".py", ".toml", ".yml", ".yaml", ".txt"}
 PUBLIC_PROJECT_REPOSITORIES = {
     "IICP", "iicp-client-python", "iicp-client-rust", "iicp-client-typescript",
     "iicp-directory-php", "iicp-directory-rust", "iicp-management",
-    "iicp-node-monitor", "iicp-web-node",
+    "iicp-node-monitor", "iicp-web-node", "iicp-qualification",
 }
 PROJECT_REPOSITORY = re.compile(
     r"(?:https://github\.com/RobLe3/|(?<![/A-Za-z0-9])RobLe3/)([A-Za-z0-9_.-]+)"

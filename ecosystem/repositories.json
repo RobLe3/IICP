@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-26",
+  "generated_at": "2026-11-30",
   "current_namespace": "RobLe3",
   "planned_namespace": "iicp-protocol",
   "organization_plan": "github-free",
@@ -97,6 +97,17 @@
       "protocol": "1.9",
       "release": "0.11.0",
       "package": "crates:iicp-management-core"
+    },
+    {
+      "id": "qualification-reporting",
+      "name": "iicp-qualification",
+      "url": "https://github.com/RobLe3/iicp-qualification",
+      "visibility": "public",
+      "lifecycle": "active",
+      "authority": "public qualification reporting and receipt derivatives; not an implementation or acceptance authority",
+      "language": "Python",
+      "protocol": null,
+      "release": null
     }
   ]
 }
